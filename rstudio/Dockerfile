@@ -1,4 +1,4 @@
-FROM rocker/rstudio:4.6.0
+FROM rocker/rstudio:4.6.2
 
 # OCI standard image labels (org.opencontainers.image.*); registry-agnostic
 # metadata readable via `docker inspect`. Replaces the deprecated LABEL maintainer.
@@ -6,9 +6,9 @@ LABEL org.opencontainers.image.authors="Dave Tang <me@davetang.org>" \
       org.opencontainers.image.source="https://github.com/davetang/learning_docker/blob/main/rstudio/Dockerfile" \
       org.opencontainers.image.description="Rocker-based RStudio Server with common libraries and R packages" \
       org.opencontainers.image.title="rstudio" \
-      org.opencontainers.image.base.name="rocker/rstudio:4.6.0"
+      org.opencontainers.image.base.name="rocker/rstudio:4.6.2"
 
-ARG bioc_ver=3.23
+ARG bioc_ver=3.24
 
 # Install system libraries needed to build common R/Bioconductor packages.
 # Note: no `apt-get upgrade` on purpose — keep the package set pinned to the
